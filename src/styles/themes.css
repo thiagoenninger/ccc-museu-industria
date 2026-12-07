@@ -1,0 +1,79 @@
+:root,
+[data-theme="galeria"] {
+  color-scheme: dark;
+  --color-surface-page: var(--basalto-850);
+  --color-surface-raised: var(--basalto-800);
+  --color-surface-sunken: var(--basalto-900);
+  --color-surface-media: var(--basalto-950);
+  --color-surface-tile-empty: var(--basalto-700);
+  --color-surface-scrim: #0c0e0fd6;
+  --color-text-primary: var(--osso-100);
+  --color-text-secondary: var(--osso-300);
+  --color-text-muted: var(--aco-300);
+  --color-text-disabled: #6b7276;
+  --color-text-accent: var(--ambar-300);
+  --color-text-link: var(--turquesa-400);
+  --color-text-on-brand: var(--petroleo-900);
+  --color-text-on-accent: var(--ink-900);
+  --color-brand-primary: var(--turquesa-400);
+  --color-brand-primary-hover: var(--turquesa-300);
+  --color-brand-primary-pressed: var(--turquesa-500);
+  --color-brand-accent: var(--ambar-500);
+  --color-header-bg: var(--basalto-900);
+  --color-header-border: var(--basalto-600);
+  --color-header-fg: var(--osso-100);
+  --color-header-fg-muted: var(--osso-300);
+  --color-header-marker: var(--ambar-500);
+  --color-border-subtle: var(--basalto-700);
+  --color-border-default: var(--basalto-600);
+  --color-border-strong: #7c8386;
+  --color-border-focus: var(--turquesa-400);
+  --color-state-hover: #f1ece014;
+  --color-state-pressed: #f1ece024;
+  --color-state-selected-bg: #66c8c42e;
+  --color-state-selected-border: var(--turquesa-400);
+  --color-state-selected-bar: var(--ambar-500);
+  --color-state-warning-fg: var(--ocre-500);
+}
+[data-theme="papel"] {
+  color-scheme: light;
+  --color-surface-page: var(--cal-100);
+  --color-surface-raised: var(--cal-50);
+  --color-surface-sunken: var(--cal-200);
+  --color-surface-media: var(--basalto-950);
+  --color-surface-tile-empty: var(--basalto-700);
+  --color-surface-scrim: #0c0e0fb8;
+  --color-text-primary: var(--ink-900);
+  --color-text-secondary: var(--aco-700);
+  --color-text-muted: var(--aco-600);
+  --color-text-disabled: #8b9194;
+  --color-text-accent: var(--ambar-700);
+  --color-text-link: var(--petroleo-700);
+  --color-text-on-brand: var(--cal-100);
+  --color-text-on-accent: var(--ink-900);
+  --color-brand-primary: var(--petroleo-700);
+  --color-brand-primary-hover: var(--petroleo-800);
+  --color-brand-primary-pressed: var(--petroleo-900);
+  --color-brand-accent: var(--ambar-500);
+  --color-header-bg: var(--cal-50);
+  --color-header-border: var(--cal-400);
+  --color-header-fg: var(--ink-900);
+  --color-header-fg-muted: var(--aco-700);
+  --color-header-marker: var(--petroleo-700);
+  --color-border-subtle: var(--cal-300);
+  --color-border-default: var(--cal-400);
+  --color-border-strong: #7f7867;
+  --color-border-focus: var(--petroleo-800);
+  --color-state-hover: #1d55600f;
+  --color-state-pressed: #1d556022;
+  --color-state-selected-bg: var(--petroleo-100);
+  --color-state-selected-border: var(--petroleo-700);
+  --color-state-selected-bar: var(--ambar-500);
+  --color-state-warning-fg: var(--ocre-800);
+}
+
+:root {
+  --color-text-on-media: var(--osso-100);
+  --color-text-on-media-accent: var(--ambar-300);
+  --color-border-on-media-focus: var(--turquesa-400);
+}

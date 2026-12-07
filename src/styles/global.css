@@ -1,0 +1,70 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+body {
+  background: var(--color-surface-page);
+  color: var(--color-text-primary);
+  font: 400 16px / 1.5 var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none;
+  user-select: none;
+}
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+figure {
+  margin: 0;
+  padding: 0;
+}
+ul,
+ol {
+  list-style: none;
+}
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  border-radius: var(--radius-none);
+  padding: 0;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+img {
+  display: block;
+  max-width: 100%;
+  -webkit-user-drag: none;
+}
+
+:focus-visible {
+  outline: var(--border-focus) solid var(--color-border-focus);
+  outline-offset: 3px;
+  box-shadow:
+    0 0 0 3px var(--color-surface-page),
+    0 0 0 9px var(--color-border-focus);
+}
+[data-focus-target]:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

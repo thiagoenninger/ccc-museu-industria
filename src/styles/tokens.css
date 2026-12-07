@@ -1,0 +1,89 @@
+:root {
+  /* Primitivas */
+  --cal-50: #fbf8f2;
+  --cal-100: #f5f0e6;
+  --cal-200: #ece5d6;
+  --cal-300: #d9d0bc;
+  --cal-400: #b9af98;
+  --osso-100: #f1ece0;
+  --osso-300: #c9c4b6;
+  --ink-900: #1e2224;
+  --petroleo-900: #0e2f36;
+  --petroleo-800: #14434c;
+  --petroleo-700: #1d5560;
+  --petroleo-600: #2a6f7b;
+  --petroleo-100: #dcebec;
+  --turquesa-600: #23807c;
+  --turquesa-500: #3fa9a5;
+  --turquesa-400: #66c8c4;
+  --turquesa-300: #a5dedb;
+  --ambar-800: #6e3507;
+  --ambar-700: #8f4608;
+  --ambar-500: #f5960e;
+  --ambar-300: #f8c36b;
+  --guara-700: #a92e16;
+  --guara-500: #d9472b;
+  --guara-300: #f29b87;
+  --mata-700: #1f5e4b;
+  --mata-500: #3d8a6e;
+  --mata-300: #8ccbb0;
+  --sepia-700: #6a4e2f;
+  --sepia-500: #9a754a;
+  --sepia-300: #d8bf93;
+  --aco-700: #454c50;
+  --aco-600: #5b6366;
+  --aco-500: #6b7479;
+  --aco-300: #a9b0b3;
+  --basalto-950: #0c0e0f;
+  --basalto-900: #101314;
+  --basalto-850: #15191a;
+  --basalto-800: #1b2022;
+  --basalto-700: #262c2e;
+  --basalto-600: #343b3e;
+  --azulejo-600: #2f5fa3;
+  --azulejo-300: #9bbdeb;
+  --ocre-800: #6b4a00;
+  --ocre-500: #e9b72c;
+
+  /* Espaçamento */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --space-10: 128px;
+  --space-margin: clamp(20px, 3.125vw, 60px);
+  --space-block: 10px;
+
+  /* Bordas, raios e opacidades */
+  --border-hairline: 1px;
+  --border-rule: 2px;
+  --border-focus: 3px;
+  --border-selected-bar: 4px;
+  --radius-none: 0;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --opacity-disabled: 0.4;
+  --opacity-ghost: 0.12;
+  --opacity-image-secondary: 0.55;
+
+  /* Legenda sobre mídia*/
+  --media-caption-plateau: rgb(12 14 15 / 0.68);
+  --media-caption-fade: 56px;
+
+  /* Toque */
+  --touch-min: 48px;
+  --touch-comfort: 64px;
+  --touch-large: 80px;
+
+  /* Camadas */
+  --z-header: 100;
+  --z-overlay: 200;
+  --z-modal: 300;
+  --z-toast: 400;
+}

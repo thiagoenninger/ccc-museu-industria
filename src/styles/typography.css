@@ -1,0 +1,36 @@
+:root {
+  --font-display:
+    "Source Serif 4", "Source Serif Pro", Georgia, "Times New Roman", serif;
+  --font-sans: "IBM Plex Sans", system-ui, "Segoe UI", Arial, sans-serif;
+  --font-condensed:
+    "IBM Plex Sans Condensed", "IBM Plex Sans", system-ui, "Arial Narrow",
+    sans-serif;
+  --measure: 62ch;
+}
+.type-display {
+  font: 500 clamp(44px, min(5.2vw, 9.6vh), 88px) / 1.05 var(--font-display);
+  letter-spacing: -0.02em;
+}
+.type-title-xl {
+  font: 500 clamp(32px, min(2.9vw, 5vh), 48px) / 1.125 var(--font-display);
+  letter-spacing: -0.01em;
+}
+.type-title-md {
+  font: 600 clamp(24px, min(2.2vw, 3.6vh), 38px) / 1.2 var(--font-display);
+  letter-spacing: -0.01em;
+}
+.type-reading-lg {
+  font: 400 clamp(19px, min(1.45vw, 2.6vh), 24px) / 1.5 var(--font-display);
+}
+.type-body-touch {
+  font: 400 clamp(17px, 1.9vh, 20px) / 1.5 var(--font-sans);
+}
+.type-eyebrow {
+  font: 600 14px / 16px var(--font-condensed);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.type-meta {
+  font: 500 14px / 18px var(--font-condensed);
+  letter-spacing: 0.02em;
+}
