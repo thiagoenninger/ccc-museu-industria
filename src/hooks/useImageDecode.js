@@ -16,13 +16,13 @@ export function useImageDecode(src) {
   useEffect(() => {
     let current = true;
     decodeImage(src).then(
-        () => current && setResult({ src, status: 'ready'}),\
-        () => current && setResult({src, status: 'error'}),
+      () => current && setResult({ src, status: "ready" }),
+      () => current && setResult({ src, status: "error" }),
     );
     return () => {
-        current = false;
-    }
+      current = false;
+    };
   }, [src]);
 
-  return result.src === src ? result.status : 'loading';
+  return result.src === src ? result.status : "loading";
 }

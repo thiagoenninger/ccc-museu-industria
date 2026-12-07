@@ -1,0 +1,38 @@
+.stack {
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  min-height: 0;
+  min-width: 0;
+}
+.layer {
+  grid-area: 1 / 1;
+  min-height: 0;
+  min-width: 0;
+}
+.layer[data-state="out"] {
+  pointer-events: none;
+}
+
+.screen > .layer[data-state="in"] {
+  animation: global(screen-in) var(--motion-historical-nav) var(--ease-out) both;
+}
+.screen > .layer[data-state="out"],
+.handoff > .layer[data-state="out"] {
+  animation: global(screen-out) var(--motion-micro) var(--ease-out) both;
+}
+.reading > .layer[data-state="in"] {
+  animation: global(fade-in) var(--motion-standard) var(--ease-out) both;
+}
+.reading > .layer[data-state="out"] {
+  animation: global(reading-out) var(--motion-micro) var(--ease-in) both;
+}
+
+.reading > .layer[data-state="in"]:not(:only-child) {
+  visibility: hidden;
+  animation: none;
+}
+.reading > .layer[data-state="in"]:not(:only-child) * {
+  animation: none !important;
+  transition: none !important;
+  visibility: hidden !important;
+}

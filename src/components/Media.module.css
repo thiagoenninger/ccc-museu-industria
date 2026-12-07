@@ -1,0 +1,25 @@
+.frame,
+.fallback {
+  overflow: hidden;
+  background: var(--color-surface-tile-empty);
+}
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation: global(fade-in) var(--motion-media-transition) var(--ease-out) both;
+}
+.fallback {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  padding: var(--space-6);
+  text-align: center;
+  color: var(--color-text-on-media);
+}
+.description {
+  max-width: 40ch;
+  font-size: 16px;
+}
