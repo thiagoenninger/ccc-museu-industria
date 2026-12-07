@@ -1,0 +1,67 @@
+[
+  {
+    "slot": "negocios",
+    "file": "negocios-refinaria-aerea.jpg",
+    "match": "similar",
+    "title": "Refinaria Presidente Bernardes - panoramio",
+    "author": "enioprado",
+    "license": "CC BY-SA 3.0",
+    "width": 4926,
+    "height": 3278,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Refinaria_Presidente_Bernardes_-_panoramio.jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Refinaria_Presidente_Bernardes_-_panoramio.jpg",
+    "note": "Vista do alto de um complexo industrial: composição parecida, mas é a refinaria, não a siderúrgica."
+  },
+  {
+    "slot": "negocios",
+    "file": "negocios-cosipa.jpg",
+    "match": "contexto",
+    "title": "Cosipa 1",
+    "author": "OS2Warp",
+    "license": "Domínio público",
+    "width": 2048,
+    "height": 1256,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Cosipa_1.jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Cosipa_1.jpg",
+    "note": "Siderúrgica vista da estrada (2005), ao nível do solo."
+  },
+  {
+    "slot": "meio-ambiente",
+    "file": "meio-ambiente-refinaria-mata.jpg",
+    "match": "contexto",
+    "title": "Refinaria Presidente Bernardes - panoramio (1)",
+    "author": "enioprado",
+    "license": "CC BY-SA 3.0",
+    "width": 4928,
+    "height": 3280,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Refinaria_Presidente_Bernardes_-_panoramio_(1).jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Refinaria_Presidente_Bernardes_-_panoramio_%281%29.jpg",
+    "note": "Torres industriais emolduradas pela mata, sem o reflexo na água."
+  },
+  {
+    "slot": "meio-ambiente",
+    "file": "meio-ambiente-rio-reflexo.jpg",
+    "match": "contexto",
+    "title": "Naturalmente",
+    "author": "Marcus Cabaleiro",
+    "license": "CC BY-SA 3.0",
+    "width": 2953,
+    "height": 827,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Naturalmente.jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Naturalmente.jpg",
+    "note": "Rio refletindo mata e serra, sem indústria; formato panorâmico."
+  },
+  {
+    "slot": "turismo",
+    "file": "turismo-serra-baixada.jpg",
+    "match": "contexto",
+    "title": "A Serra do Mar e a Baixada Santista",
+    "author": "Felipechagascarvalho",
+    "license": "CC BY-SA 4.0",
+    "width": 4128,
+    "height": 2106,
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:A_Serra_do_Mar_e_a_Baixada_Santista.jpg",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/A_Serra_do_Mar_e_a_Baixada_Santista.jpg",
+    "note": "Paisagem da Serra do Mar; não mostra o calçadão."
+  }
+]
