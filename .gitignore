@@ -1,0 +1,5 @@
+node_modules
+dist
+imagens-alternativas
+*.local
+.DS_Store
