@@ -7,7 +7,7 @@ const subscribe = (notify) => {
   return () => media?.removeEventListener("change", notify);
 };
 
-export function useReduceMotion() {
+export function useReducedMotion() {
   return useSyncExternalStore(
     subscribe,
     () => window.matchMedia?.(QUERY).matches ?? false,

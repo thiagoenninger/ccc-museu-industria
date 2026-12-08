@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { AttractScreen } from "./components/AttractScreen";
 import { Header } from "./components/Header";
+import { ThemeSelect } from "./components/ThemeSelect";
 import { Transition } from "./components/Transition";
 import { readConfig } from "./data/config";
 import { ACTIVE_IMAGES } from "./data/media-sources";
@@ -47,7 +48,24 @@ export default function App({ config = readConfig(window.location.search) }) {
             onHome={reset}
           />
           <main className={styles.main}>
-            <p style={{ padding: 48 }}>Escolha de temas: próxima etapa.</p>
+            <Transition
+              id={screen.name}
+              variant="handoff"
+              className={styles.fill}
+            >
+              {screen.name === "themes" ? (
+                <ThemeSelect
+                  onSelect={(themeId, origin) =>
+                    setScreen({ name: "explore", themeId, origin })
+                  }
+                />
+              ) : (
+                <p style={{ padding: 48 }}>
+                  Tema escolhido: {screen.themeId} (a exploração vem na próxima
+                  etapa)
+                </p>
+              )}
+            </Transition>
           </main>
         </div>
       )}
