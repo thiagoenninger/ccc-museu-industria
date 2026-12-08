@@ -1,8 +1,56 @@
-export default function App() {
+import { useCallback, useEffect, useState } from "react";
+import { AttractScreen } from "./components/AttractScreen";
+import { Header } from "./components/Header";
+import { Transition } from "./components/Transition";
+import { readConfig } from "./data/config";
+import { ACTIVE_IMAGES } from "./data/media-sources";
+
+import { decodeImage } from "./hooks/useImageDecode";
+import styles from "./App.module.css";
+
+export default function App({ config = readConfig(window.location.search) }) {
+  const [screen, setScreen] = useState({ name: "attract" });
+  const [appearance, setAppearance] = useState(config.defaultAppearance);
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = appearance;
+    document
+      .querySelector('meta[name="theme-color"]')
+      ?.setAttribute("content", appearance === "papel" ? "#F5F0E6" : "#15191A");
+  }, [appearance]);
+
+  useEffect(() => {
+    Object.values(ACTIVE_IMAGES).forEach((image) =>
+      decodeImage(image.src).catch(() => {}),
+    );
+  }, []);
+
+  const reset = useCallback(() => {
+    setScreen({ name: "attract" });
+    setAppearance(config.defaultAppearance);
+  }, [config.defaultAppearance]);
+
   return (
-    <main style={{ padding: 48 }}>
-      <p className="type-eyebrow">Museu da Indústria · Cubatão</p>
-      <h1 className="type-title-md">Uma nova Cubatão</h1>
-    </main>
+    <Transition
+      id={screen.name === "attract" ? "attract" : "app"}
+      className={styles.root}
+    >
+      {screen.name === "attract" ? (
+        <AttractScreen onStart={() => setScreen({ name: "themes" })} />
+      ) : (
+        <div className={styles.shell}>
+          <Header
+            appearance={appearance}
+            onToggleAppearance={() =>
+              setAppearance((a) => (a === "galeria" ? "papel" : "galeria"))
+            }
+            onHome={reset}
+          />
+          <main className={styles.main}>
+            <p style={{ padding: 48 }}>Escolha de temas: próxima etapa.</p>
+          </main>
+        </div>
+      )}
+    </Transition>
   );
 }
