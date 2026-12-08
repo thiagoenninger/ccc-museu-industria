@@ -1,0 +1,71 @@
+.tabs {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.indicator {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: calc(100% / 3);
+  height: var(--border-selected-bar);
+  transition: transform var(--motion-historical-nav) var(--ease-in-out);
+  pointer-events: none;
+}
+.indicator::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--space-2);
+  width: 40px;
+  background: var(--color-state-selected-bar);
+}
+.tab {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: var(--space-1);
+  min-height: var(--touch-large);
+  padding: var(--space-2) var(--space-2) var(--space-4);
+  text-align: left;
+  color: var(--color-text-muted);
+}
+.tab:hover {
+  color: var(--color-text-primary);
+}
+.tab:active {
+  background: var(--color-state-pressed);
+}
+.tab[aria-selected="true"] {
+  color: var(--color-text-primary);
+}
+.tab[aria-selected="true"] .name {
+  font-weight: 600;
+}
+.tab:focus-visible {
+  outline-offset: -3px;
+  box-shadow:
+    inset 0 0 0 6px var(--color-surface-page),
+    inset 0 0 0 9px var(--color-border-focus);
+}
+.name {
+  font-size: 17px;
+  line-height: 22px;
+  white-space: nowrap;
+}
+@media (max-width: 1500px) {
+  .name {
+    font-size: 15px;
+  }
+  .tab {
+    padding-inline: var(--space-1);
+  }
+}
+@media (max-width: 767px) {
+  .name {
+    font-size: 15px;
+    line-height: 20px;
+  }
+}
