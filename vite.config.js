@@ -11,10 +11,6 @@ function listar(dir) {
   });
 }
 
-/**
- * Gera dist/sw.js depois do build, com a lista completa de arquivos a pré-carregar.
- * A versão do cache é o hash do conteúdo: qualquer mudança cria um cache novo (P-11).
- */
 function serviceWorker() {
   return {
     name: "sw-offline",
@@ -42,4 +38,9 @@ export default defineConfig({
   base: "./",
   plugins: [react(), serviceWorker()],
   build: { assetsInlineLimit: 0 },
+  test: {
+    environment: "jsdom",
+    setupFiles: ["./src/test/setup.js"],
+    css: { modules: { classNameStrategy: "non-scoped" } },
+  },
 });

@@ -34,7 +34,7 @@ export function InactivityDialog({ seconds, onContinue }) {
         aria-describedby="inat-texto"
       >
         <h2 id="inat-titulo" className="type-title-md">
-          Você ainda está ai?
+          Você ainda está aí?
         </h2>
         <p id="inat-texto" className="type-body-touch">
           Esta tela volta ao início em
@@ -49,7 +49,7 @@ export function InactivityDialog({ seconds, onContinue }) {
         <button ref={button} type="button" className={styles.button}>
           Continuar explorando
         </button>
-        <p className={styles.hint}>Toque em qualqer ponto para continuar</p>
+        <p className={styles.hint}>Toque em qualquer ponto para continuar.</p>
       </div>
     </div>
   );

@@ -17,8 +17,8 @@ export const THEMES = [
       },
       {
         id: "passeios-agua",
-        x: 28,
-        y: 52,
+        x: 38,
+        y: 58,
         title: "Passeios pela água",
         description:
           "Roteiros contemplativos e atividades ao ar livre, com foco em educação ambiental.",

@@ -20,5 +20,5 @@ export function aplicarAtualizacaoPendente() {
     () => window.location.reload(),
     { once: true },
   );
-  espera.postMessage("APLICAR_ATUALIZAÇÃO");
+  espera.postMessage("APLICAR_ATUALIZACAO");
 }

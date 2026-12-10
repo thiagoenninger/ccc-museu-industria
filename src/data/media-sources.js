@@ -8,9 +8,9 @@ const credit = "Imagem do protótipo · crédito a definir pela curadoria";
 
 export const ACTIVE_IMAGES = {
   turismo: {
-    src: "./images/turismo.jpg",
-    width: 428,
-    height: 283,
+    src: "./images/turismo.png",
+    width: 1535,
+    height: 510,
     credit,
     origin,
     rights,
@@ -18,17 +18,17 @@ export const ACTIVE_IMAGES = {
   },
   negocios: {
     src: "./images/negocios.jpg",
-    width: 627,
-    height: 364,
+    width: 1200,
+    height: 800,
     credit,
     origin,
     rights,
     alt: "Vista aérea de um grande complexo industrial, com galpões, chaminés e tanques.",
   },
   "meio-ambiente": {
-    src: "./images/meio-ambiente.jpg",
-    width: 356,
-    height: 236,
+    src: "./images/meio_ambiente.png",
+    width: 896,
+    height: 504,
     credit,
     origin,
     rights,

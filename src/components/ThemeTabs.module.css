@@ -51,13 +51,13 @@
     inset 0 0 0 9px var(--color-border-focus);
 }
 .name {
-  font-size: 17px;
-  line-height: 22px;
+  font-size: 14px;
+  line-height: 20px;
   white-space: nowrap;
 }
 @media (max-width: 1500px) {
   .name {
-    font-size: 15px;
+    font-size: 13px;
   }
   .tab {
     padding-inline: var(--space-1);
@@ -65,7 +65,7 @@
 }
 @media (max-width: 767px) {
   .name {
-    font-size: 15px;
-    line-height: 20px;
+    font-size: 13px;
+    line-height: 18px;
   }
 }

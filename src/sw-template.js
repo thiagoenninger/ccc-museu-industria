@@ -48,7 +48,7 @@ self.addEventListener("fetch", (evento) => {
         return await fetch(request);
       } catch (erro) {
         if (request.mode === "navigate")
-          return await cache.match("./index.html");
+          return (await cache.match("./index.html")) ?? Response.error();
         throw erro;
       }
     }),

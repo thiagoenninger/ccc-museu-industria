@@ -21,12 +21,12 @@
   color: var(--color-text-accent);
 }
 .hero {
-  font: 500 clamp(40px, min(4.6vw, 9vh), 88px) / 1.02 var(--font-display);
+  font: 500 clamp(32px, min(3.7vw, 7.2vh), 70px) / 1.02 var(--font-display);
   letter-spacing: -0.02em;
   text-wrap: balance;
 }
 .title {
-  font: 500 clamp(28px, min(2.5vw, 4.6vh), 46px) / 1.12 var(--font-display);
+  font: 500 clamp(22px, min(2vw, 3.7vh), 37px) / 1.12 var(--font-display);
   letter-spacing: -0.01em;
   text-wrap: balance;
 }
@@ -48,7 +48,7 @@
   min-height: var(--touch-comfort);
   padding: var(--space-2) var(--space-2) var(--space-2) 0;
   text-align: left;
-  font-size: 19px;
+  font-size: 15px;
   line-height: 1.3;
 }
 .item > * {
@@ -61,7 +61,7 @@
   background: var(--color-state-pressed);
 }
 .itemNumber {
-  font: 500 28px / 1 var(--font-display);
+  font: 500 22px / 1 var(--font-display);
   color: var(--color-text-accent);
 }
 .facts {
@@ -102,7 +102,7 @@
 }
 .nextTitle {
   color: var(--color-text-primary);
-  font: 500 22px / 1.25 var(--font-display);
+  font: 500 18px / 1.25 var(--font-display);
 }
 .next svg {
   flex: none;
@@ -120,7 +120,7 @@
   align-items: center;
   gap: var(--space-2);
   min-height: var(--touch-comfort);
-  font-size: 17px;
+  font-size: 14px;
   font-weight: 600;
   color: var(--color-text-link);
   text-decoration: underline;
@@ -132,7 +132,16 @@
 .guide {
   padding: var(--space-3) var(--space-2);
   color: var(--color-text-muted);
-  font-size: 15px;
+  font-size: 13px;
+}
+.article :global(.type-reading-lg) {
+  font-size: clamp(16px, min(1.15vw, 2.1vh), 19px);
+}
+.article :global(.type-body-touch) {
+  font-size: clamp(14px, 1.5vh, 16px);
+}
+.article :global(.type-eyebrow) {
+  font-size: 12px;
 }
 @media (max-width: 1023px), (orientation: portrait) {
   .scroll {
@@ -153,18 +162,18 @@
     gap: var(--space-2);
   }
   .article :global(.type-reading-lg) {
-    font-size: 17px;
+    font-size: 14px;
     line-height: 1.4;
   }
   .article :global(.type-body-touch) {
-    font-size: 15px;
+    font-size: 13px;
     line-height: 1.35;
   }
   .hero {
-    font-size: 48px;
+    font-size: 38px;
   }
   .title {
-    font-size: 28px;
+    font-size: 22px;
   }
   .facts dt {
     margin-top: var(--space-2);
@@ -175,10 +184,10 @@
   .item {
     min-height: var(--touch-min);
     padding-block: var(--space-1);
-    font-size: 17px;
+    font-size: 14px;
   }
   .itemNumber {
-    font-size: 22px;
+    font-size: 18px;
   }
   .nav {
     flex-direction: column;
@@ -189,11 +198,11 @@
     padding-block: var(--space-1);
   }
   .nextTitle {
-    font-size: 18px;
+    font-size: 15px;
   }
   .all {
     min-height: var(--touch-min);
-    font-size: 15px;
+    font-size: 13px;
   }
   .guide {
     display: none;
