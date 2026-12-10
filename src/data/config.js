@@ -17,7 +17,7 @@ export function readConfig(search) {
     idleSeconds: seconds("inatividade", DEFAULT_CONFIG.idleSeconds),
     warningSeconds: seconds("aviso", DEFAULT_CONFIG.warningSeconds),
     defaultAppearance:
-      tema === "papel" || tema === "escuro"
+      tema === "papel" || tema === "galeria"
         ? tema
         : DEFAULT_CONFIG.defaultAppearance,
   };

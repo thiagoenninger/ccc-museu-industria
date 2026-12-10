@@ -2,7 +2,7 @@ import styles from "./ModeSwitch.module.css";
 
 const OPTIONS = [
   { value: "hoje", label: "Cubatão hoje" },
-  { value: "posibilidades", label: "Possibilidades" },
+  { value: "possibilidades", label: "Possibilidades" },
 ];
 
 export function ModeSwitch({ mode, onChange }) {

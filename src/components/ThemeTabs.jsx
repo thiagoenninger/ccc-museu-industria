@@ -1,4 +1,4 @@
-import { THEMES } from "../data/theme";
+import { THEMES } from "../data/themes";
 
 import styles from "./ThemeTabs.module.css";
 

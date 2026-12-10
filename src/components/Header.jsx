@@ -5,7 +5,7 @@ export function Header({ appearance, onToggleAppearance, onHome }) {
   const other = appearance === "galeria" ? "Papel" : "Galeria";
   return (
     <header className={styles.header}>
-      <p className={`&{styles.brand} type-eyebrow`}>
+      <p className={`${styles.brand} type-eyebrow`}>
         Museu da Indústria · Cubatão
       </p>
       <button

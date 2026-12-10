@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { ACTIVE_IMAGES } from "../data/media-sources";
-import { THEMES } from "../data/theme";
+import { THEMES } from "../data/themes";
 
 import { useReducedMotion } from "../hooks/useReducedMotion";
 import { FutureSteps } from "./FutureSteps";
@@ -44,7 +44,7 @@ export function ThemeSelect({ onSelect }) {
             data-focus-target
             className={styles.title}
           >
-            Explore possibilidades para o future de Cubatão
+            Explore possibilidades para o futuro de Cubatão
           </h1>
         </div>
 

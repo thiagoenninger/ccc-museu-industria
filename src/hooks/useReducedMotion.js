@@ -1,6 +1,6 @@
 import { useSyncExternalStore } from "react";
 
-const QUERY = "(prefers-reduce-motion: reduce)";
+const QUERY = "(prefers-reduced-motion: reduce)";
 const subscribe = (notify) => {
   const media = window.matchMedia?.(QUERY);
   media?.addEventListener("change", notify);

@@ -1,0 +1,201 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  flex: 1;
+}
+.scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: clamp(12px, 5vh, 72px) var(--space-2) var(--space-4);
+}
+.article {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(12px, 2.2vh, 24px);
+  max-width: 44ch;
+}
+.eyebrow {
+  color: var(--color-text-accent);
+}
+.hero {
+  font: 500 clamp(40px, min(4.6vw, 9vh), 88px) / 1.02 var(--font-display);
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.title {
+  font: 500 clamp(28px, min(2.5vw, 4.6vh), 46px) / 1.12 var(--font-display);
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+.note {
+  color: var(--color-text-secondary);
+}
+.list {
+  margin-top: var(--space-2);
+}
+.list li + li {
+  border-top: var(--border-hairline) solid var(--color-border-subtle);
+}
+.item {
+  display: grid;
+  grid-template-columns: 36px 1fr 24px;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  min-height: var(--touch-comfort);
+  padding: var(--space-2) var(--space-2) var(--space-2) 0;
+  text-align: left;
+  font-size: 19px;
+  line-height: 1.3;
+}
+.item > * {
+  transition: transform var(--motion-standard) var(--ease-out);
+}
+.item:hover > :not(:first-child) {
+  transform: translateX(6px);
+}
+.item:active {
+  background: var(--color-state-pressed);
+}
+.itemNumber {
+  font: 500 28px / 1 var(--font-display);
+  color: var(--color-text-accent);
+}
+.facts {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+.facts dt {
+  margin-top: var(--space-3);
+  color: var(--color-text-muted);
+}
+.facts dd {
+  margin: var(--space-1) 0 0;
+}
+.nav {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+.next {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  width: 100%;
+  min-height: var(--touch-large);
+  padding: var(--space-3) 0;
+  text-align: left;
+  border-block: var(--border-hairline) solid var(--color-border-default);
+  transition: transform var(--motion-micro) var(--ease-out);
+}
+.nextText {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  color: var(--color-text-accent);
+}
+.nextTitle {
+  color: var(--color-text-primary);
+  font: 500 22px / 1.25 var(--font-display);
+}
+.next svg {
+  flex: none;
+  transition: transform var(--motion-standard) var(--ease-out);
+}
+.next:hover svg {
+  transform: translateX(6px);
+}
+.next:active {
+  background: var(--color-state-pressed);
+  transform: scale(0.99);
+}
+.all {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--touch-comfort);
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--color-text-link);
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+.all:active {
+  background: var(--color-state-pressed);
+}
+.guide {
+  padding: var(--space-3) var(--space-2);
+  color: var(--color-text-muted);
+  font-size: 15px;
+}
+@media (max-width: 1023px), (orientation: portrait) {
+  .scroll {
+    flex: none;
+    overflow: visible;
+    padding-top: var(--space-5);
+  }
+  .article {
+    max-width: var(--measure);
+  }
+}
+@media (orientation: landscape) and (max-height: 860px) {
+  .scroll {
+    padding-top: var(--space-3);
+    padding-bottom: var(--space-2);
+  }
+  .article {
+    gap: var(--space-2);
+  }
+  .article :global(.type-reading-lg) {
+    font-size: 17px;
+    line-height: 1.4;
+  }
+  .article :global(.type-body-touch) {
+    font-size: 15px;
+    line-height: 1.35;
+  }
+  .hero {
+    font-size: 48px;
+  }
+  .title {
+    font-size: 28px;
+  }
+  .facts dt {
+    margin-top: var(--space-2);
+  }
+  .facts dd {
+    margin-top: 0;
+  }
+  .item {
+    min-height: var(--touch-min);
+    padding-block: var(--space-1);
+    font-size: 17px;
+  }
+  .itemNumber {
+    font-size: 22px;
+  }
+  .nav {
+    flex-direction: column;
+    gap: 0;
+  }
+  .next {
+    min-height: var(--touch-comfort);
+    padding-block: var(--space-1);
+  }
+  .nextTitle {
+    font-size: 18px;
+  }
+  .all {
+    min-height: var(--touch-min);
+    font-size: 15px;
+  }
+  .guide {
+    display: none;
+  }
+}

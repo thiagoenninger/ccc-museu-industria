@@ -1,4 +1,4 @@
-import { FUTURE_STEPS } from "../data/theme";
+import { FUTURE_STEPS } from "../data/themes";
 import { useOnlineStatus } from "../hooks/useOnlineStatus";
 import { Icon } from "./Icon";
 import styles from "./FutureSteps.module.css";

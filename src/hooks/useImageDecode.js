@@ -11,7 +11,7 @@ export function decodeImage(src) {
 }
 
 export function useImageDecode(src) {
-  const [result, setResult] = useState({ src, status: " loading" });
+  const [result, setResult] = useState({ src, status: "loading" });
 
   useEffect(() => {
     let current = true;

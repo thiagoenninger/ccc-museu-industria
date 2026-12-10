@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from "react";
 import { AttractScreen } from "./components/AttractScreen";
+import { Explorer } from "./components/Explorer";
 import { Header } from "./components/Header";
 import { ThemeSelect } from "./components/ThemeSelect";
 import { Transition } from "./components/Transition";
@@ -32,43 +33,59 @@ export default function App({ config = readConfig(window.location.search) }) {
   }, [config.defaultAppearance]);
 
   return (
-    <Transition
-      id={screen.name === "attract" ? "attract" : "app"}
-      className={styles.root}
-    >
-      {screen.name === "attract" ? (
-        <AttractScreen onStart={() => setScreen({ name: "themes" })} />
-      ) : (
-        <div className={styles.shell}>
-          <Header
-            appearance={appearance}
-            onToggleAppearance={() =>
-              setAppearance((a) => (a === "galeria" ? "papel" : "galeria"))
-            }
-            onHome={reset}
-          />
-          <main className={styles.main}>
-            <Transition
-              id={screen.name}
-              variant="handoff"
-              className={styles.fill}
-            >
-              {screen.name === "themes" ? (
-                <ThemeSelect
-                  onSelect={(themeId, origin) =>
-                    setScreen({ name: "explore", themeId, origin })
-                  }
-                />
-              ) : (
-                <p style={{ padding: 48 }}>
-                  Tema escolhido: {screen.themeId} (a exploração vem na próxima
-                  etapa)
-                </p>
-              )}
-            </Transition>
-          </main>
-        </div>
-      )}
-    </Transition>
+    <>
+      <Transition
+        id={screen.name === "attract" ? "attract" : "app"}
+        className={styles.root}
+      >
+        {screen.name === "attract" ? (
+          <AttractScreen onStart={() => setScreen({ name: "themes" })} />
+        ) : (
+          <div className={styles.shell}>
+            <Header
+              appearance={appearance}
+              onToggleAppearance={() =>
+                setAppearance((a) => (a === "galeria" ? "papel" : "galeria"))
+              }
+              onHome={reset}
+            />
+            <main className={styles.main}>
+              <Transition
+                id={screen.name}
+                variant="handoff"
+                className={styles.fill}
+              >
+                {screen.name === "themes" ? (
+                  <ThemeSelect
+                    onSelect={(themeId, origin) =>
+                      setScreen({
+                        name: "explore",
+                        themeId,
+                        mode: "hoje",
+                        pinId: null,
+                        origin,
+                      })
+                    }
+                  />
+                ) : (
+                  <Explorer
+                    state={screen}
+                    origin={screen.origin}
+                    onChange={(state) =>
+                      setScreen({
+                        name: "explore",
+                        themeId: state.themeId,
+                        mode: state.mode,
+                        pinId: state.pinId,
+                      })
+                    }
+                  />
+                )}
+              </Transition>
+            </main>
+          </div>
+        )}
+      </Transition>
+    </>
   );
 }

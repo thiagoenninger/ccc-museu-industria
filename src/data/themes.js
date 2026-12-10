@@ -4,16 +4,16 @@ export const THEMES = [
     name: "Turismo",
     summary: "Orla, cultura e visitação",
     intro:
-      "A orla e a Serra do Mar são cenário natural para atrais visitantes.",
+      "A orla e a Serra do Mar são cenário natural para atrair visitantes.",
     pins: [
       {
-        id: "palco",
+        id: "orla-palco",
         x: 60,
         y: 72,
-        title: "Orla com palco",
+        title: "Orla como palco",
         description:
-          "Feiras, músicas e eventos culturais aproveitando o calçadão e a vista para as montanhas.",
-        actors: "Prefeituras, museu e produtores culturais",
+          "Feiras, música e eventos culturais aproveitando o calçadão e a vista para as montanhas.",
+        actors: "Prefeitura, museu e produtores culturais",
       },
       {
         id: "passeios-agua",
@@ -22,7 +22,7 @@ export const THEMES = [
         title: "Passeios pela água",
         description:
           "Roteiros contemplativos e atividades ao ar livre, com foco em educação ambiental.",
-        actors: "Prefeituras, operadores de turismo e escolas",
+        actors: "Prefeitura, operadores de turismo e escolas",
       },
       {
         id: "mirantes-trilhas",
