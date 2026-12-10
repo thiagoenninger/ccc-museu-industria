@@ -1,0 +1,39 @@
+.scrim {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-5);
+  background: var(--color-surface-scrim);
+  animation: global(fade-in) var(--motion-standard) var(--ease-out) both;
+}
+.dialog {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  width: min(640px, 100%);
+  padding: var(--space-7);
+  text-align: center;
+  background: var(--color-surface-raised);
+  border-top: var(--border-selected-bar) solid var(--color-state-selected-bar);
+  animation: global(rise-in) var(--motion-standard) var(--ease-out) both;
+}
+.count {
+  font: 500 128px / 1 var(--font-display);
+  color: var(--color-text-accent);
+  font-variant-numeric: tabular-nums;
+}
+.button {
+  min-height: var(--touch-large);
+  padding: 0 var(--space-7);
+  background: var(--color-brand-primary);
+  color: var(--color-text-on-brand);
+  font-size: 20px;
+  font-weight: 600;
+}
+.hint {
+  color: var(--color-text-secondary);
+}

@@ -2,12 +2,14 @@ import { useCallback, useEffect, useState } from "react";
 import { AttractScreen } from "./components/AttractScreen";
 import { Explorer } from "./components/Explorer";
 import { Header } from "./components/Header";
+import { InactivityDialog } from "./components/InactivityDialog";
 import { ThemeSelect } from "./components/ThemeSelect";
 import { Transition } from "./components/Transition";
 import { readConfig } from "./data/config";
 import { ACTIVE_IMAGES } from "./data/media-sources";
 
 import { decodeImage } from "./hooks/useImageDecode";
+import { useInactivity } from "./hooks/useInactivity";
 import styles from "./App.module.css";
 
 export default function App({ config = readConfig(window.location.search) }) {
@@ -32,6 +34,13 @@ export default function App({ config = readConfig(window.location.search) }) {
     setAppearance(config.defaultAppearance);
   }, [config.defaultAppearance]);
 
+  const { remaining, dismiss } = useInactivity({
+    enabled: screen.name !== "attract",
+    idleSeconds: config.idleSeconds,
+    warningSeconds: config.warningSeconds,
+    onTimeout: reset,
+  });
+
   return (
     <>
       <Transition
@@ -41,7 +50,7 @@ export default function App({ config = readConfig(window.location.search) }) {
         {screen.name === "attract" ? (
           <AttractScreen onStart={() => setScreen({ name: "themes" })} />
         ) : (
-          <div className={styles.shell}>
+          <div className={styles.shell} inert={remaining !== null}>
             <Header
               appearance={appearance}
               onToggleAppearance={() =>
@@ -86,6 +95,9 @@ export default function App({ config = readConfig(window.location.search) }) {
           </div>
         )}
       </Transition>
+      {remaining !== null && (
+        <InactivityDialog seconds={remaining} onContinue={dismiss} />
+      )}
     </>
   );
 }
