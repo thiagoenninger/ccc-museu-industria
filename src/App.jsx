@@ -10,6 +10,7 @@ import { ACTIVE_IMAGES } from "./data/media-sources";
 
 import { decodeImage } from "./hooks/useImageDecode";
 import { useInactivity } from "./hooks/useInactivity";
+import { aplicarAtualizacaoPendente } from "./offline";
 import styles from "./App.module.css";
 
 export default function App({ config = readConfig(window.location.search) }) {
@@ -28,6 +29,10 @@ export default function App({ config = readConfig(window.location.search) }) {
       decodeImage(image.src).catch(() => {}),
     );
   }, []);
+
+  useEffect(() => {
+    if (screen.name === "attract") aplicarAtualizacaoPendente();
+  }, [screen.name]);
 
   const reset = useCallback(() => {
     setScreen({ name: "attract" });
